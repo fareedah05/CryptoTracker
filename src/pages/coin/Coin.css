@@ -1,0 +1,105 @@
+/* Coin.css */
+
+.coin {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Coin Name Section */
+.coin-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.coin-name img {
+    width: 40px;
+    height: 40px;
+}
+
+.coin-name p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Chart Section */
+.coin-chart {
+    width: 100%;
+}
+
+/* Coin Info Section */
+.coin-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.coin-info ul {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10px; /* compact row height */
+    margin: 0;
+    border-bottom: 1px solid #3c3c3c;
+    list-style: none;
+    font-size: 14px;
+}
+
+.coin-info ul li:first-child {
+    font-weight: 500;
+}
+
+/* Spinner */
+.Spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+.spin {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #7927ff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .coin-info ul {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+
+    .coin-name img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .coin-name p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 500px) {
+    .coin-info ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+    }
+
+    .coin-name {
+        gap: 5px;
+    }
+}

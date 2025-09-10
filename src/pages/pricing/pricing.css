@@ -1,0 +1,86 @@
+.pricing-page {
+  padding: 50px 5%;
+  text-align: center;
+  background-color: #0a0a23;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.pricing-hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.pricing-hero p {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color: #aaa;
+}
+
+.pricing-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.pricing-card {
+  background-color: #1a1a40;
+  padding: 25px 20px;
+  border-radius: 12px;
+  width: 250px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pricing-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.pricing-card .price {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.pricing-card ul {
+  text-align: left;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.pricing-card li {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.pricing-card button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: #fff;
+  color: #393939;
+  transition: 0.2s;
+}
+
+.pricing-card button:hover {
+  background-color: #007bff;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pricing-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pricing-card {
+    width: 80%;
+  }
+}
